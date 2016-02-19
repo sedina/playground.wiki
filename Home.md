@@ -5,9 +5,7 @@ This AddressBook app requires grunt, bower and node to be installed prior to ins
 ### To run the app (starts session in your browser on localhost:9000):
 `
 npm install
-
 bower install
-
 grunt serve
 `
 
